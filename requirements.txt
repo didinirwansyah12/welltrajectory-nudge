@@ -3,3 +3,4 @@ pandas
 numpy
 matplotlib
 xlsxwriter
+jinja2>=3.1.6
